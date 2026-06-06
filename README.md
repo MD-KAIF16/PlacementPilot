@@ -1,36 +1,216 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 PlacementPilot AI
 
-## Getting Started
+A modern placement preparation platform built for engineering students.
 
-First, run the development server:
+PlacementPilot AI combines **DSA Tracking**, **Aptitude Roadmaps**, **Progress Analytics**, **Interview Preparation**, and **Placement Readiness Tracking** into a single productivity-focused platform.
+
+---
+
+## ✨ Features
+
+### 📚 DSA Tracker
+
+* Topic-wise DSA Roadmap
+* 250+ Curated Questions
+* Progress Tracking
+* Revision Scheduler
+* Topic Analytics
+* Readiness Score
+
+### 🧠 Aptitude Preparation
+
+* Quantitative Aptitude Roadmap
+* Logical Reasoning Roadmap
+* Verbal Ability Roadmap
+* Topic Completion Tracking
+* Progress Analytics
+
+### 📊 Analytics Dashboard
+
+* DSA Progress
+* Aptitude Progress
+* Topic Mastery
+* Readiness Score
+* Activity Tracking
+* Study Heatmaps
+
+### 👤 User Profile
+
+* Personalized Dashboard
+* Progress Overview
+* Activity Timeline
+* Achievement System
+
+### 🔐 Authentication
+
+* Secure Login & Signup
+* Google OAuth Support
+* Session Management
+* Protected Routes
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+* Next.js 15
+* React 19
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+* Shadcn UI
+
+### Backend
+
+* Next.js Server Actions
+* NextAuth
+* Prisma ORM
+
+### Database
+
+* SQLite
+* Prisma
+
+### State Management
+
+* Zustand
+
+### Validation & Security
+
+* Zod
+* bcryptjs
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+├── app/
+├── actions/
+├── components/
+├── lib/
+├── hooks/
+├── store/
+├── prisma/
+└── types/
+```
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/MD-KAIF16/PlacementPilot.git
+```
+
+Move into the project directory:
+
+```bash
+cd PlacementPilot
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📸 Screenshots
 
-To learn more about Next.js, take a look at the following resources:
+### Dashboard
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Add Screenshot Here
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### DSA Tracker
 
-## Deploy on Vercel
+Add Screenshot Here
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Aptitude Roadmap
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Add Screenshot Here
+
+### Analytics
+
+Add Screenshot Here
+
+---
+
+## 🎯 Roadmap
+
+### Completed
+
+* Authentication System
+* User Profiles
+* Dashboard
+* DSA Tracker
+* Aptitude Roadmap
+* Analytics Foundation
+* Progress Tracking
+
+### In Progress
+
+* Advanced Analytics
+* Revision Engine
+* Readiness Scoring
+
+### Planned
+
+* Resume Builder
+* Interview Preparation
+* AI Resume Review
+* Company Specific Tracks
+* Placement Prediction Engine
+
+---
+
+## 🔮 Future Vision
+
+PlacementPilot AI aims to become a complete placement preparation ecosystem where students can:
+
+* Track DSA Progress
+* Practice Aptitude
+* Prepare for Interviews
+* Build Resumes
+* Monitor Readiness
+* Receive AI-powered guidance
+
+---
+
+## 👨‍💻 Author
+
+**MD KAIF**
+
+GitHub:
+https://github.com/MD-KAIF16
+
+---
+
+## ⭐ Support
+
+If you found this project useful:
+
+* Star the repository
+* Share feedback
+* Suggest improvements
+
+
+
+Built with ❤️ using Next.js, TypeScript, Prisma and Tailwind CSS.
