@@ -1,0 +1,25 @@
+1 Maximum and Minimum Element in an Array Easy Traversal Array Basics 3 https://www.geeksforgeeks.org/maximum-andminimum-in-an-array/
+2 Reverse the Array Easy Two Pointers In-place Manipulation 3 https://www.geeksforgeeks.org/write-a-program-toreverse-an-array-orstring/
+3 Contains Duplicate Easy Hashing HashSet 4 https://leetcode.com/problems/containsduplicate/
+4 Given Sum Pair Easy Hashing / Two Pointers Pair Finding 4 https://www.geeksforgeeks.org/given-a-sorted-androtated-array-find-ifthere-is-a-pair-with-agiven-sum/
+5 Kth Largest Element in an Array Medium Heap Priority Queue 5 https://leetcode.com/problems/kth-largestelement-in-an-array/
+6 Repeat and Missing Number Array Medium Math + Hashing Frequency Logic 4 https://www.interviewbit.com/problems/repeat-andmissing-number-array/
+7 Chocolate Distribution Problem Medium Sorting Window Optimization 3 https://www.geeksforgeeks.org/chocolate-distributionproblem/
+8 Best Time to Buy and Sell Stock Medium Greedy Running Minimum 5 https://leetcode.com/problems/best-time-tobuy-and-sell-stock/
+9 Search in Rotated Sorted Array Medium Binary Search Rotated Array 5 https://leetcode.com/problems/search-inrotated-sorted-array/
+10 Find Minimum in Rotated Sorted Array Medium Binary Search Rotated Search 4 https://leetcode.com/problems/findminimum-in-rotatedsorted-array/
+11 Container With Most Water Medium Two Pointers Area Optimization 5 https://leetcode.com/problems/containerwith-most-water/
+12 3Sum Medium Sorting + Two Pointers Triplet Search 5 https://leetcode.com/problems/3sum/
+13 Merge Overlapping Intervals Medium Intervals Sorting + Merge 5 https://leetcode.com/problems/mergeintervals/
+14 Maximum Subarray Medium Kadane Running Sum 5 https://leetcode.com/problems/maximumsubarray/
+15 Subarray Sum Divisible K Medium-Hard Prefix Sum Mod Arithmetic 4 https://leetcode.com/problems/subarraysums-divisible-by-k/
+16 Product of Array Except Self Hard Prefix-Suffix Space Optimization 5 https://leetcode.com/problems/product-ofarray-except-self/
+17 Trapping Rain Water Hard Two Pointers Prefix Max 5 https://leetcode.com/problems/trapping-rainwater/
+18 Maximum Product Subarray Hard Modified Kadane DP on Arrays 4 https://leetcode.com/problems/maximumproduct-subarray/
+19 Next Permutation Hard Simulation Permutation Logic 5 https://leetcode.com/problems/nextpermutation/
+20 Find Pair with Sum in Sorted & Rotated Array Hard Circular Two Pointers Rotated Logic 3 https://www.geeksforgeeks.org/given-a-sorted-androtated-array-find-ifthere-is-a-pair-with-agiven-sum/
+21 Array Palindrome Merge Operations Hard Greedy Merge Strategy 2 https://www.geeksforgeeks.org/find-minimum-numberof-merge-operations-tomake-an-arraypalindrome/
+22 Biggest Number Formation Hard Greedy + Sorting Custom Comparator 4 https://www.geeksforgeeks.org/given-an-array-ofnumbers-arrange-thenumbers-to-form-thebiggest-number/
+23 Space Optimization Using Bit Manipulation Hard Bit Manipulation Bit Tricks 3 https://www.geeksforgeeks.org/space-optimizationusing-bit-manipulations/
+24 Print All Combinations of r Elements Hard Backtracking Recursion 3 https://www.geeksforgeeks.org/print-all-possiblecombinations-of-relements-in-a-givenarray-of-size-n/
+25 Mo's Algorithm Very Hard SQRT Decomposition Offline Queries 2 https://www.geeksforgeeks.org/mos-algorithm-querysquare-rootdecomposition-set-1-introduction/
